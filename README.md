@@ -1,16 +1,21 @@
-## Hi there 👋
+# Ynfante Music Records Studio
 
-<!--
-**santiago-ynfante/santiago-ynfante** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ynfante Music Records Studio is an independent music publishing and AI video production studio founded by Santiago Ynfante Sánchez.
 
-Here are some ideas to get you started:
+## Music catalog
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+The studio's catalog includes 550 songs, registered through Sentric/ASCAP and generating royalties.
+
+## La Vecindad — Dominican Flow
+
+*La Vecindad — Dominican Flow* is a vertical mini-series in production, built for continuity:
+
+- 5 locked characters
+- 11-shot storyboard
+- 360° set bible with 8 plates
+
+**Next run:** LTX-2.5 GPU test clip.
+
+## Website
+
+https://ynfante-music-records-studio.pages.dev/
